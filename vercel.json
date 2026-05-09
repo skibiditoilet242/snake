@@ -1,0 +1,5 @@
+{
+    "routes": [
+        { "src": "/api/log", "dest": "/api/log.js" }
+    ]
+}
